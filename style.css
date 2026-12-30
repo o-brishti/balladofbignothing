@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Sacramento&display=swap");
+body{margin:0;min-height:100vh;color:#14261d;font:20px/1.7 "IM Fell English",Georgia,serif;
+ background:radial-gradient(ellipse at top,#eef4e8,#b5cbb0 60%,#7d9c85) fixed}
+main{max-width:34em;margin:0 auto;padding:8vh 24px}
+h1{font:400 64px/1.1 "Sacramento",cursive;margin:0 0 24px}
+a{color:inherit}
+.archive{list-style:none;padding:0}
+.archive li{display:flex;gap:18px;border-bottom:1px solid #14261d55;padding:8px 0}
+.archive time{white-space:nowrap;opacity:.7}
+.archive img{display:block;max-width:100%;margin-top:8px}
