@@ -5,15 +5,71 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>things i make</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    section { margin-bottom: 40px; }
+    h2 { font-size: 20px; font-weight: normal; margin: 0; }
+    section p { margin: 0 0 10px; }
+    .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+    figure { margin: 0; }
+    figure img, .empty { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+    .empty { background: #14261d22; }
+    figcaption { font-size: 15px; line-height: 1.4; margin-top: 4px; }
+  </style>
 </head>
 <body>
 <main>
   <a href="index.html">home</a>
-  <h1>things i make</h1>
-  <ul class="archive">
-    <!-- newest first: add one line for every new post -->
-    <li><time>dd.mm.yy</time><span>what i made<!-- photo: <img src="photo.jpg" alt=""> or video: <a href="LINK">watch</a> --></span></li>
-  </ul>
+  <h1>somethings i made</h1>
+  <!-- ONE <section> = one day (or one batch). newest first: copy a whole section and paste it above the others.
+       the date and the note are optional: delete either line if you don't want it. -->
+  <section>
+    <h2>31.12.26</h2>
+    <p>so i got into crocheting last year because my friend gave me handmade crochet gifts and these are the things i made. i don't really like crocheting anymore. i still do it occasionally since i like giving handmade gifts. i still suck at it ofc. also 2 bookmarks and a weird octahedron thingy for gifting purposes.</p>
+    <div class="tiles">
+      <!-- one <figure> per picture. change the file name in BOTH places -->
+      <figure>
+        <a href="images/9.jpeg"><img src="images/9.jpeg" alt="bag"></a>
+        <figcaption>for the friend who is the reason why i started making handmade gifts in the first place. the colors remind me of that one edition of 100 years of solitude, i don't have that edition.</figcaption>
+      </figure>
+      <figure>
+        <a href="images/8.jpeg"><img src="images/8.jpeg" alt="star"></a>
+        <figcaption>spiral star because recipient deserved a star</figcaption>
+      </figure>
+      <figure>
+        <a href="images/7.jpeg"><img src="images/7.jpeg" alt="smth"></a>
+        <figcaption>idk what this is but the images are from things the recipient loves, did a similar thing once for another friend</figcaption>
+      </figure>
+      <figure>
+        <a href="images/6.jpeg"><img src="images/6.jpeg" alt="bookmark"></a>
+        <figcaption>bookmark, design from pinterest, i painted after maybe decades (i have not seen how to train you dragon, i personally also don't use bookmarks, i fold pages)</figcaption>
+      </figure>
+      <figure>
+        <a href="images/5.jpeg"><img src="images/5.jpeg" alt="butterflies"></a>
+        <figcaption>my favorite things that i've ever crocheted. gifted to a lot of people. didn't expect any reaction so idc.</figcaption>
+      </figure>
+      <figure>
+        <a href="images/4.jpeg"><img src="images/4.jpeg" alt="pouch"></a>
+        <figcaption>pouch that was technically very faulty and could collapse if my friend decided to play with it a bit too much (recipient was happy ig but her gifts for me are a lot better)</figcaption>
+      </figure>
+      <figure>
+        <a href="images/4.jpeg"><img src="images/4.jpeg" alt="pouch"></a>
+        <figcaption>pouch that was technically very faulty and could collapse if my friend decided to play with it a bit too much (recipient was happy ig but her gifts for me are a lot better)</figcaption>
+      </figure>
+      <figure>
+        <a href="images/3.jpeg"><img src="images/3.jpeg" alt="spidy beanie"></a>
+        <figcaption>beanie that took a lot of time and i used to be proud of it(but recipient never wore it, i understand ig)</figcaption>
+      </figure>
+      <figure>
+        <a href="images/2.jpeg"><img src="images/2.jpeg" alt="bag"></a>
+        <figcaption>extremely bright useless bag (recipient was happy because recipient was my mom)</figcaption>
+      </figure>
+      <figure>
+        <a href="images/1.jpeg"><img src="images/1.jpeg" alt="golves"></a>
+        <figcaption>useless gloves (didn't gift)</figcaption>
+      </figure>
+      <figure><div class="empty"></div><figcaption>another caption</figcaption></figure>
+    </div>
+  </section>
 </main>
 </body>
 </html>
